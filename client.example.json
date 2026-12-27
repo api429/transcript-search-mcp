@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "transcripts": {
+      "command": "/absolute/path/transcript-search-mcp/.venv/bin/python",
+      "args": [
+        "-B",
+        "/absolute/path/transcript-search-mcp/server.py",
+        "--folder",
+        "/absolute/path/transcript-search-mcp/examples"
+      ]
+    }
+  }
+}
